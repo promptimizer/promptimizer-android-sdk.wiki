@@ -1,1 +1,2 @@
-Welcome to the promptimizer-android-sdk wiki!
+Calm Rating Recipe goes here
+Headspace Rating Recipe goes here
