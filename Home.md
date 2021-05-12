@@ -1,4 +1,4 @@
-# [Configuring Firebase](firebase-configuration)
+# [Firebase Configuration](firebase-configuration)
 In order to properly display sentiment and rating prompts, you will need to configure Firebase. You will learn how to set up a basic sentiment and rating prompt in this guide.
 
 # [Ratings Recipes](ratings-recipes)
