@@ -1,8 +1,8 @@
 # Configuring Firebase
-In order to properly display sentiment and rating prompts
+In order to properly display sentiment and rating prompts, you will need to configure Firebase 
 
 # Ratings Recipes
-Here is a collection of popular apps and their strategies for asking users for ratings. You will learn how to configure Promptimizer to mimic these popular strategies.
+A collection of popular apps and their strategies for asking users for ratings. You will learn how to configure Promptimizer to mimic these popular strategies.
 
 [Headspace](https://www.headspace.com/) - 20 minutes of meditation for higher ratings (RECIPE COMING SOON)
 
