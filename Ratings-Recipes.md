@@ -1,5 +1,5 @@
-## Headspace
-20 minutes of meditation for higher ratings (RECIPE COMING SOON)
+## Headspace (RECIPE COMING SOON)
+20 minutes of meditation for higher ratings
 
-## Calm
-target users that favorite a session for higher ratings (RECIPE COMING SOON)
+## Calm (RECIPE COMING SOON)
+Target users that favorite a session for higher ratings
