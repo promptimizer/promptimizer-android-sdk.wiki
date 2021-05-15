@@ -44,7 +44,7 @@ Promptimizer.getPrompt( “level-two-completed-screen”) { prompt ->
 }
 ```
 
-A small portion of your users have a chance to see the sentiment prompt.
+A small portion of your users now have a chance to see the sentiment prompt.
 
 ## Rating Prompt
 You want to show the ratings prompt at locations you know users are happiest. You don't want to spam users though, so you should only show the rating prompt to a limited number of users and should not show the rating prompt to users who have seen it recently.
@@ -73,4 +73,4 @@ Promptimizer.getPrompt( “level-one-completed-screen”) { prompt ->
 }
 ```
 
-A small portion of your users have a chance to see the in-app rating prompt.
+A small portion of your users now have a chance to see the in-app rating prompt.
