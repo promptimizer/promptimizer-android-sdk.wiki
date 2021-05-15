@@ -74,3 +74,5 @@ Promptimizer.getPrompt( “level-two-completed-screen”) { prompt ->
 ```
 
 A small portion of your users now have a chance to see the in-app rating prompt.
+
+![Firebase Sentiment and Rating Variants](https://user-images.githubusercontent.com/140911/118376917-b52c8580-b57f-11eb-8085-c960836ec058.png)
