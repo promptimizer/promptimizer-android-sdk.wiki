@@ -68,7 +68,7 @@ And then select "Review" and "Start Experiment"
 
 Now when you call Promptimizer after level two is complete:
 ```
-Promptimizer.getPrompt( “level-one-completed-screen”) { prompt ->
+Promptimizer.getPrompt( “level-two-completed-screen”) { prompt ->
   Promptimizer.showPrompt(activity, prompt)
 }
 ```
