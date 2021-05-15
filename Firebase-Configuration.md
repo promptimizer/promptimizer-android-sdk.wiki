@@ -21,34 +21,56 @@ Parameter for baseline/variants: `promptToShow`
 Baseline: Leave this as `(empty string)`
 
 Variant A (level one):
-`{"type":"sentiment","location":"level-one-completed-screen","title":"Do you love this game?","positive_button":"Yes","negative_button":"No"}`
+`{"type":"sentiment","location":"level-one-completed-screen","title":"Do you love our game?","positive_button":"Yes","negative_button":"No"}`
 
-Click "Add parameter" 
+Click "Add another variant" 
 
 Variant B (level two):
-`{"type":"sentiment","location":"level-two-completed-screen","title":"Do you love this game?","positive_button":"Yes","negative_button":"No"}`
+`{"type":"sentiment","location":"level-two-completed-screen","title":"Do you love our game?","positive_button":"Yes","negative_button":"No"}`
 
-And then finally select "Start Experiment"
+And then select "Review" and "Start Experiment"
 
-Now when you call Promptimizer after level one is complete
+Now when you call Promptimizer after level one is complete:
 ```
 Promptimizer.getPrompt( “level-one-completed-screen”) { prompt ->
   Promptimizer.showPrompt(activity, prompt)
 }
 ```
 
-And after level two is complete
+And after level two is complete:
 ```
 Promptimizer.getPrompt( “level-two-completed-screen”) { prompt ->
   Promptimizer.showPrompt(activity, prompt)
 }
 ```
 
-A small portion of your users will see a sentiment prompt.
+A small portion of your users have a chance to see the sentiment prompt.
 
 ## Rating Prompt
 You want to show the ratings prompt at locations you know users are happiest. You don't want to spam users though, so you should only show the rating prompt to a limited number of users and should not show the rating prompt to users who have seen it recently.
 
-Here is an example configuration to do just that for a high score screen:
+Here is an example configuration to do just that for a high score screen after level two, which we determined from our sentiment prompt test has the happiest users:
 
-## Tracking other events
+Experiment name: `Sentiment Prompt - Level Complete`
+
+Targeting: 5% of users
+
+Goals: You can use any metric (e.g., Retention (15+ days)) since we only want to show the rating prompt at one location.
+
+Parameter for baseline/variants: `promptToShow`
+
+Baseline: Leave this as `(empty string)`
+
+Variant A (level two):
+`{"type":"rating","location":"location-two"}`
+
+And then select "Review" and "Start Experiment"
+
+Now when you call Promptimizer after level two is complete:
+```
+Promptimizer.getPrompt( “level-one-completed-screen”) { prompt ->
+  Promptimizer.showPrompt(activity, prompt)
+}
+```
+
+A small portion of your users have a chance to see the in-app rating prompt.
