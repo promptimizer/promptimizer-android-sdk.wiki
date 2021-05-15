@@ -10,7 +10,7 @@ You want to show the sentiment prompt to find where you users are happiest. You 
 
 Here is an example configuration to test if users are happiest after completing level one vs level two of a video game:
 
-Experiment name: `Sentiment Prompt - Level Complete`
+Experiment name: `Sentiment Prompt - Level Complete Test`
 
 Targeting: 5% of users
 
@@ -51,7 +51,7 @@ You want to show the ratings prompt at locations you know users are happiest. Yo
 
 Here is an example configuration to do just that for a high score screen after level two, which we determined from our sentiment prompt test has the happiest users:
 
-Experiment name: `Sentiment Prompt - Level Complete`
+Experiment name: `Rating Prompt - Level Two Complete`
 
 Targeting: 5% of users
 
