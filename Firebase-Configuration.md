@@ -74,3 +74,6 @@ Promptimizer.getPrompt( “level-two-completed-screen”) { prompt ->
 ```
 
 A small portion of your users now have a chance to see the in-app rating prompt.
+
+## Rating Recipes
+If you'd like to check out more advanced implementations, try one of our [rating recipes](https://github.com/promptimizer/promptimizer-android-sdk/wiki/Ratings-Recipes).
