@@ -1,6 +1,47 @@
-## Firebase Console
-N.B.: if you have not yet implemented Remote Config in your app, follow the [Get Started guide](https://firebase.google.com/docs/remote-config/get-started?platform=android).
+## Add Firebase
+If you have not yet implemented Firebase [Analytics](https://firebase.google.com/docs/analytics/get-started?platform=android) and [Remote Config](https://firebase.google.com/docs/remote-config/get-started?platform=android) in your app, Firebase has detailed steps in their guides. After you have added Firebase, your app will contain similar code:
 
+
+In your project's top level `build.gradle`
+buildscript {
+    ...
+    dependencies {
+        ...
+        classpath 'com.google.gms:google-services:<latest-version>'
+    }
+}
+
+
+In your app's `build.gradle`
+```
+plugins {
+    ...
+    id 'com.google.gms.google-services'
+}
+dependencies {
+    ...
+    implementation platform('com.google.firebase:firebase-bom:<latest-version>')
+    implementation 'com.google.firebase:firebase-config-ktx'
+    implementation 'com.google.firebase:firebase-analytics-ktx'
+}
+```
+
+In your app's activity/fragment (or wherever you use Firebase)
+```
+    val remoteConfig = Firebase.remoteConfig
+    val configSettings = remoteConfigSettings {
+        minimumFetchIntervalInSeconds = 3600
+    }
+    remoteConfig.setConfigSettingsAsync(configSettings)
+    remoteConfig.fetchAndActivate()
+
+    val firebaseAnalytics = Firebase.analytics
+```
+
+And lastly, make sure to [download](https://support.google.com/firebase/answer/7015592/download-firebase-config-file-or-object?hl=en#zippy=%2Cin-this-article) your `google-services.json` file and place in the top level folder of your app module.
+
+
+## Open Firebase Console
 1. Open your [Firebase Console](https://console.firebase.google.com/) and select your app.
 2. Select the A/B Testing menu item, as this is where you will configure your Sentiment and Rating prompts.
 3. Select "Create experiment" and "Remote Config" if this is your first Firebase A/B testing experiment.
