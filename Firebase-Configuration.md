@@ -3,6 +3,7 @@ If you have not yet implemented Firebase [Analytics](https://firebase.google.com
 
 
 In your project's top level `build.gradle`
+```
 buildscript {
     ...
     dependencies {
@@ -10,7 +11,7 @@ buildscript {
         classpath 'com.google.gms:google-services:<latest-version>'
     }
 }
-
+```
 
 In your app's `build.gradle`
 ```
