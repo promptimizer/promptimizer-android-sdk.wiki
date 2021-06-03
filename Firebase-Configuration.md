@@ -1,4 +1,4 @@
-## Add Firebase
+## Add Firebase to your project
 If you have not yet implemented Firebase [Analytics](https://firebase.google.com/docs/analytics/get-started?platform=android) and [Remote Config](https://firebase.google.com/docs/remote-config/get-started?platform=android) in your app, Firebase has detailed steps in their guides. After you have added Firebase, your app will contain similar code:
 
 
@@ -39,7 +39,7 @@ In your app's activity/fragment (or wherever you use Firebase)
     val firebaseAnalytics = Firebase.analytics
 ```
 
-And lastly, make sure to [download](https://support.google.com/firebase/answer/7015592/download-firebase-config-file-or-object?hl=en#zippy=%2Cin-this-article) your `google-services.json` file and place in the top level folder of your app module.
+And lastly, make sure to [download](https://support.google.com/firebase/answer/7015592/download-firebase-config-file-or-object?hl=en#zippy=%2Cin-this-article) your `google-services.json` file and place in the top level folder of your app module. This will require creating a [Firebase project(https://console.firebase.google.com/) if you have not already done so.
 
 
 ## Open Firebase Console
@@ -47,7 +47,7 @@ And lastly, make sure to [download](https://support.google.com/firebase/answer/7
 2. Select the A/B Testing menu item, as this is where you will configure your Sentiment and Rating prompts.
 3. Select "Create experiment" and "Remote Config" if this is your first Firebase A/B testing experiment.
 
-## Add a Sentiment Prompt
+## Add a Sentiment Prompt to Remote Config
 You want to show the sentiment prompt to find where you users are happiest. You can experiment with multiple locations and find your most activated users.
 
 Here is an example configuration to test if users are happiest after completing level one vs level two of a video game:
@@ -88,7 +88,7 @@ Promptimizer.getPrompt( “level-two-completed-screen”) { prompt ->
 
 A small portion of your users now have a chance to see the sentiment prompt.
 
-## Add a Rating Prompt
+## Add a Rating Prompt to Remote Config
 You want to show the ratings prompt at locations you know users are happiest. You don't want to spam users though, so you should only show the rating prompt to a limited number of user.
 
 Here is an example configuration to do that for the high score screen after level two, which we determined from our sentiment prompt test has the happiest users:
