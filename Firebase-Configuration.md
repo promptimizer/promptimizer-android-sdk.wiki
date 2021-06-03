@@ -42,7 +42,7 @@ In your app's activity/fragment (or wherever you use Firebase)
 And lastly, make sure to [download](https://support.google.com/firebase/answer/7015592/download-firebase-config-file-or-object?hl=en#zippy=%2Cin-this-article) your `google-services.json` file and place in the top level folder of your app module. This will require creating a [Firebase project(https://console.firebase.google.com/) if you have not already done so.
 
 
-## Open Firebase Console
+## Open the Firebase Console
 1. Open your [Firebase Console](https://console.firebase.google.com/) and select your app.
 2. Select the A/B Testing menu item, as this is where you will configure your Sentiment and Rating prompts.
 3. Select "Create experiment" and "Remote Config" if this is your first Firebase A/B testing experiment.
